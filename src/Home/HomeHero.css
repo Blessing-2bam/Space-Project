@@ -1,0 +1,146 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body background */
+body {
+  background-image: url('../assets/background-home-desktop.jpg'); /* Adjust path if needed */
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh; /* allow content to expand */
+  font-family: "Roboto", sans-serif;
+  color: white;
+}
+
+/* Hero container */
+.overall-firstdiv {
+  display: flex;
+  
+  gap: 300px;
+  align-items: center;
+  padding: 5% 10%; /* vertical and horizontal padding */
+  min-height: 100vh; /* fill the screen */
+  
+}
+
+
+
+/* Left text section */
+.overall-firstsubdiv h3 {
+  text-transform: uppercase;
+  font-weight: 300;
+  font-size: 25px;
+  margin-bottom: 5px;
+  font-family: sans-serif;
+}
+
+ .overall-firstdiv .overall-firstsubdiv h1{
+  font-weight: 100;
+  font-size: 120px;
+  font-family: "Gentium Plus", serif;
+  margin-bottom: 5px;
+}
+
+.overall-firstdiv .overall-firstsubdiv p {
+  width: 480px;
+  line-height: 1.5;
+  font-size: 18px;
+  color: white;
+  font-weight: bold;
+}
+
+/* Right Explore circle */
+.overall-firstdiv .overall-firstsubsdiv h2 {
+  font-family: "Gentium Plus", serif;
+  font-weight: lighter;
+  font-size: 30px;
+  background-color: #fff;
+  width: 220px;
+  height: 220px;
+  color: black;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 1200px) {
+  .overall-firstdiv {
+    gap: 150px;
+    padding: 5% 8%;
+  }
+
+  .overall-firstsubdiv h1 {
+    font-size: 90px;
+  }
+
+  .overall-firstsubdiv p {
+    width: 400px;
+    font-size: 16px;
+  }
+
+  .overall-firstsubsdiv h2 {
+    width: 180px;
+    height: 180px;
+    font-size: 26px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 850px) {
+  .overall-firstdiv {
+    flex-direction: column;
+    text-align: center;
+    gap: 50px;
+    padding: 8% 5%;
+  }
+
+  .overall-firstsubdiv h1 {
+    font-size: 70px;
+  }
+
+  .overall-firstsubdiv p {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .overall-firstsubsdiv h2 {
+    width: 160px;
+    height: 160px;
+    font-size: 22px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 500px) {
+  .overall-firstsubdiv h3 {
+    font-size: 18px;
+  }
+
+  .overall-firstsubdiv h1 {
+    font-size: 50px;
+  }
+
+  .overall-firstsubdiv p {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .overall-firstsubsdiv h2 {
+    width: 130px;
+    height: 130px;
+    font-size: 18px;
+  }
+}
+
+  
+
+
+

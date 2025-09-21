@@ -1,0 +1,209 @@
+/* === Base Styles (Desktop first) === */
+.crew-slider-container {
+  width: 100%;
+  position: relative;
+  overflow: hidden; /* keeps only 1 slide visible */
+}
+
+.crew-overall-firstdiv {
+  display: none; /* hide all by default */
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 180px;
+  animation: crewFadeIn 1s ease;
+}
+
+.crew-overall-firstdiv.active {
+  display: flex; /* show only active */
+}
+
+.crew-overall-firstdivwriting {
+  flex: 1;
+  max-width: 500px;
+}
+
+.crew-overall-firstdiv img {
+  flex-shrink: 0;
+  max-width: 400px;
+  height: auto;
+}
+
+.crew-firstdiv h2 {
+  padding-left: 170px;
+  padding-top: 50px;
+  font-family: sans-serif;
+}
+
+.crew-firstdiv span {
+  color: rgb(122, 120, 120);
+  padding-right: 20px;
+}
+
+.crew-overall-firstdivwriting h2 {
+  font-family: sans-serif;
+  color: rgb(122, 120, 120);
+  padding-bottom: 15px;
+  font-weight: 200;
+}
+
+.crew-overall-firstdivwriting h1 {
+  font-size: 50px;
+  padding-bottom: 15px;
+  font-weight: 200;
+}
+
+.crew-overall-firstdivwriting p {
+  font-size: 20px;
+  color: rgb(122, 120, 120);
+}
+
+@keyframes crewFadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* === Dots === */
+.crew-dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.crew-dot {
+  height: 12px;
+  width: 12px;
+  margin: 0 5px;
+  background-color: gray;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.crew-dot.active {
+  background-color: white;
+}
+
+@media only screen and (max-width: 850px) {
+  .crew-overall-firstdiv {
+    flex-direction: column;  /* stack text and image */
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .crew-overall-firstdivwriting {
+    max-width: 90%;
+    margin-bottom: 20px;
+    margin-top: 20px;
+  }
+
+  
+
+  .crew-overall-firstdiv img {
+    max-width: 250px;  /* shrink image for mobile */
+    height: auto;
+  }
+
+  .crew-firstdiv h2 {
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .crew-dots {
+    bottom: 0px; /* move dots up slightly */
+    
+  }
+}
+
+
+/* === Tablet (up to 1024px) ===
+@media (max-width: 1024px) {
+  .crew-overall-firstdiv {
+    padding: 0 80px;
+  }
+
+  .crew-overall-firstdivwriting h1 {
+    font-size: 40px;
+  }
+
+  .crew-overall-firstdivwriting p {
+    font-size: 18px;
+  }
+
+  .crew-overall-firstdiv img {
+    max-width: 320px;
+  }
+
+  .crew-firstdiv h2 {
+    padding-left: 80px;
+  }
+}
+
+@media (max-width: 768px) {
+  .crew-overall-firstdiv {
+    flex-direction: column-reverse; /* text on top, image below 
+    text-align: center;
+    padding: 0 40px;
+  }
+
+  .crew-overall-firstdivwriting {
+    max-width: 100%;
+  }
+
+  .crew-overall-firstdivwriting h1 {
+    font-size: 32px;
+  }
+
+  .crew-overall-firstdivwriting p {
+    font-size: 16px;
+  }
+
+  .crew-overall-firstdiv img {
+    max-width: 280px;
+    margin-top: 20px;
+  }
+
+  .crew-firstdiv h2 {
+    padding-left: 40px;
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .crew-dots {
+    position: static;
+    margin-top: 20px;
+  }
+}
+
+/* === Small Mobile (up to 480px) === 
+@media (max-width: 480px) {
+  .crew-overall-firstdivwriting h1 {
+    font-size: 26px;
+  }
+
+  .crew-overall-firstdivwriting p {
+    font-size: 14px;
+  }
+
+  .crew-overall-firstdiv img {
+    max-width: 220px;
+  }
+
+  .crew-firstdiv h2 {
+    font-size: 14px;
+  }
+}
+
+
+

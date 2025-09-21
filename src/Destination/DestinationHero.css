@@ -1,0 +1,299 @@
+/* Fonts import - keep as you had it */
+@import url("https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playwrite+IT+Moderna:wght@100..400&display=swap");
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Desktop container */
+.destination-container {
+  max-width: 1200px;  /* caps content width */
+  margin: 0 auto;     /* center */
+  padding: 0 20px;    /* safe padding from edges */
+}
+
+
+
+/* Heading */
+.firstdiv {
+  width: 100%;
+}
+.firstdiv h2 {
+  color: white;
+  font-family: "Roboto", sans-serif;
+  font-weight: 100;
+  letter-spacing: 2px;
+  padding: 80px 0 100px 180px; /* desktop */
+}
+
+/* small helper so span styling stays */
+.firstdiv span {
+  color: #aaa5a5;
+  padding-right: 20px;
+}
+
+/* === Layout Wrapper for Desktop === */
+.moonoveralldiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 80px;               /* space between image and text */
+  max-width: 1200px;       /* keeps layout inside viewport */
+  margin: 0 auto;          /* center whole block */
+  padding: 0 40px;         /* safe space from edges */
+}
+
+/* Planet Image */
+.moonoveralldiv img {
+  flex: 0 0 400px;         /* lock image width at max 400px */
+  width: 100%;
+  height: auto;
+  margin: 0;               /* remove old margin-left */
+}
+
+/* Right-side Info */
+.overalllist {
+  flex: 1;                 /* take remaining space */
+  margin: 0;               /* reset old margin-left:150px */
+}
+
+/* Destination Title */
+.overalllist h1 {
+  color: white;
+  font-family: "Gentium Plus", serif;
+  font-size: 80px;
+  padding: 20px 0;
+}
+
+/* Description */
+.overalllist p {
+  color: #aaa5a5;
+  max-width: 450px;        /* lock width for readability */
+  line-height: 1.5;
+  font-size: 20px;
+  margin: 0;
+}
+
+/* Divider line */
+.overalllist hr {
+  width: 100%;
+  max-width: 360px;
+  margin: 50px 0;
+  color: #aaa5a5;
+  height: 0.5px;
+}
+
+/* Stats Section */
+.moonflex {
+  display: flex;
+  gap: 80px;               /* evenly space stats */
+  padding: 20px 0 0;
+}
+
+.moonflexdiv,
+.moonflex-subdiv {
+  margin: 0;               /* remove negative margin hacks */
+}
+
+
+
+/* Image column (first child) */
+.moonoveralldiv > div:first-child {
+  flex: 0 0 45%;         /* fixed proportion on desktop */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.moonoveralldiv img,
+.moonoveralldiv .destination-img {
+  display: block;
+  width: 100%;
+  max-width: 400px;      /* don't exceed this on large screens */
+  height: auto;
+}
+
+/* Text column */
+
+
+/* Tabs */
+.overalllist ul {
+  margin: 0;
+  padding: 0;
+}
+.overalllist ul li {
+  display: inline;
+}
+.overalllist ul li button {
+  background: none;
+  border: none;
+  color: #aaa5a5;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  padding-right: 15px;
+  cursor: pointer;
+}
+.overalllist ul li button.active {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 17px;
+}
+
+.overalllist hr {
+  width: 360px;
+  margin-top: 50px;
+  color: #aaa5a5;
+  height: 0.5px;
+}
+
+/* Stats row */
+.moonflex {
+  display: flex;
+  gap: 40px;
+  padding: 20px 0 0;
+  align-items: flex-start;
+}
+.moonflex-subdiv {
+  margin-left: 0; /* removed negative margin that broke layout */
+}
+.moonflex p {
+  font-size: 15px;
+}
+
+/* ===========================================
+   Tablet breakpoint (769px — 1024px)
+   Keep side-by-side but reduce sizes and remove large offsets
+   =========================================== */
+@media only screen and (min-width: 769px) and (max-width: 1024px) {
+  .firstdiv h2 {
+    padding: 60px 0 60px 60px;
+    font-size: 22px;
+  }
+
+  .moonoveralldiv {
+    gap: 36px;
+    max-width: 980px;
+    padding: 0 20px;
+  }
+
+  .moonoveralldiv > div:first-child {
+    flex: 0 0 40%;
+  }
+  .moonoveralldiv img {
+    max-width: 320px;
+  }
+
+  .overalllist {
+    flex: 1 1 60%;
+  }
+  .overalllist h1 {
+    font-size: 60px;
+  }
+  .overalllist p {
+    font-size: 16px;
+    max-width: 380px;
+  }
+
+  .overalllist hr {
+    max-width: 320px;
+  }
+
+  .moonflex {
+    gap: 24px;
+    justify-content: flex-start;
+  }
+  .moonflex h2 {
+    font-size: 20px;
+  }
+  .moonflex p {
+    font-size: 13px;
+  }
+}
+
+/* ===========================================
+   Mobile breakpoint (≤768px)
+   Stack, center, remove all left offsets, prevent overflow
+   =========================================== */
+@media only screen and (max-width: 768px) {
+  /* heading */
+  .firstdiv h2 {
+    padding: 40px 16px;
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .moonoveralldiv {
+    flex-direction: column-reverse; /* text above, image below (your original flow) */
+    align-items: center;
+    gap: 24px;
+    max-width: 100%;
+    padding: 0 16px;
+  }
+
+  .moonoveralldiv > div:first-child {
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 320px; /* keep image contained */
+  }
+
+  .moonoveralldiv img {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+
+  .overalllist {
+    width: 100%;
+    max-width: 720px;
+    margin-left: 0;
+    padding: 0 8px;
+    text-align: center;
+  }
+
+  .overalllist h1 {
+    font-size: 40px;
+    margin: 8px 0;
+  }
+
+  .overalllist p {
+    font-size: 15px;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+
+  .overalllist hr {
+    width: 100%;
+    max-width: 320px;
+    margin: 20px auto;
+  }
+
+  .moonflex {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .moonflex h2 {
+    font-size: 18px;
+  }
+  .moonflex p {
+    font-size: 12px;
+  }
+}
+
+/* Small phones */
+@media only screen and (max-width: 420px) {
+  .overalllist h1 {
+    font-size: 34px;
+  }
+  .moonoveralldiv img {
+    max-width: 260px;
+  }
+  .overalllist p {
+    font-size: 14px;
+    max-width: 300px;
+  }
+}
+
