@@ -76,7 +76,7 @@ const TechnologyHero = () => {
         </div>
 
         {/* Text content */}
-        <div>
+        <div >
           <h4>THE TERMINOLOGY...</h4>
           <h1>{title}</h1>
           <p>{description}</p>

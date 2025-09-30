@@ -1,4 +1,6 @@
-
+/* ===========================
+   Global Reset
+=========================== */
 * {
   margin: 0;
   padding: 0;
@@ -37,9 +39,11 @@ ul li {
   border: 0.1px solid #585757;
   padding: 20px 25px;
   border-radius: 50%;
+  transition: all 0.3s ease;
 }
 
-.tech-firstdiv a:hover {
+.tech-firstdiv a:hover,
+.tech-firstdiv .active-link {
   background-color: white;
   color: black;
 }
@@ -53,8 +57,10 @@ ul li {
 =========================== */
 .tech-overall-firstdiv {
   display: grid;
-  grid-template-columns: 130px 590px 300px;
+  grid-template-columns: 130px 490px 300px;
   margin-left: 170px;
+  gap: 2rem;
+  align-items: start;
 }
 
 .tech-overall-firstdiv h4 {
@@ -80,18 +86,124 @@ ul li {
 }
 
 .tech-overall-firstdiv img {
-  max-width: 100%; /* fits inside the grid column */
+  max-width: 100%;
   height: auto;
   display: block;
-  margin: 20px 0;
+  margin:  0;
+  width: 500px;
 }
 
-
-
 .tech-image {
-  width: 100pz;
+  width: 100px; /* fixed typo */
   height: auto;
   max-width: 300px;
   display: block;
 }
+
+
+
+/* ===========================
+   Responsive Design
+=========================== */
+
+/* Tablet Layout */
+@media screen and (max-width: 1024px) {
+  .tech-overall-firstdiv {
+    grid-template-columns: 100px 1fr;
+    margin-left: 50px;
+  }
+
+  .tech-overall-firstdiv p {
+    width: auto;
+  }
+
+  .tech-overall-firstdiv img {
+    max-width: 500px;
+  }
+
+  .tech-firstdiv a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;   /* circle size */
+  height: 60px;
+  border-radius: 50%;  /* makes it round */
+  border: 1px solid #585757;
+  color: #aaa5a5;
+  font-size: 20px;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.tech-firstdiv a:hover {
+  background-color: white;
+  color: black;
+}
+
+/* Active link (the one currently selected) */
+.tech-firstdiv .active-link {
+  background-color: white;
+  color: black;
+}
+
+
+  
+}
+
+/* Mobile Layout */
+@media screen and (max-width: 768px) {
+  .tech-overall-firstdiv {
+    grid-template-columns: 1fr;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .tech-firstdiv {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .tech-overall-firstdiv p {
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  .tech-overall-firstdiv img {
+    max-width: 100%;
+    margin: 20px auto;
+  }
+
+  .tech-overall-firstdiv h2 {
+    padding: 40px 0 50px 0;
+  }
+
+  .tech-firstdiv a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;   /* circle size */
+  height: 60px;
+  border-radius: 50%;  /* makes it round */
+  border: 1px solid #585757;
+  color: #aaa5a5;
+  font-size: 20px;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.tech-firstdiv a:hover {
+  background-color: white;
+  color: black;
+}
+
+/* Active link (the one currently selected) */
+.tech-firstdiv .active-link {
+  background-color: white;
+  color: black;
+}
+
+}
+
 
